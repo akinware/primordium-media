@@ -4,9 +4,12 @@ Public CDN asset repository for high-definition (`1280×720`) 24-bit Animated We
 
 ## Releases
 
-### `v2026-12-06` (`Field Journal UI` & `The Long Road`)
-- `v2026-12-06/01-cell-bite.webp` — Stage I: Tactile Cell bites & membrane notches (`1280×720`)
-- `v2026-12-06/02-deepmaw-dodge.webp` — Stage II: Open Sea predator coil telegraph & sideways dodge (`1280×720`)
-- `v2026-12-06/03-winged-flight.webp` — Core Pillar / Stage III: Winged canopy flight & gliding (`1280×720`)
-- `v2026-12-06/04-ragdoll-recovery.webp` — Stage III: Active ragdoll knockdown & effortful get-up (`1280×720`)
-- `v2026-12-06/05-reef-escort.webp` — Stage IV: Underwater Reef Tribe captain dash & Glintfin swimmer escort (`1280×720`)
+### `v2026-12-06.2` (Re-staged Action Takes — `Field Journal UI` & `The Long Road`)
+- `v2026-12-06.2/01-cell-bite.webp` — Stage I: Multi-bite chunks torn from a larger Bloomfin with visible crescent wounds & morsels (`1280×720`)
+- `v2026-12-06.2/02-deepmaw-dodge.webp` — Stage II: Solo Deepmaw blue pressure-ring telegraph, sideways dodge, and jaws snapping empty water (`1280×720`)
+- `v2026-12-06.2/03-winged-flight.webp` — Core Pillar / Stage III: Full running takeoff, wingbeat climb, and soaring canopy glide (`1280×720`)
+- `v2026-12-06.2/04-ragdoll-recovery.webp` — Stage III: Full combat blow -> active ragdoll knockdown -> effortful stand-up recovery (`1280×720`)
+- `v2026-12-06.2/05-reef-escort.webp` — Stage IV: Fence-free Reef Tribe captain dash & Glintfin swimmer escort in open water (`1280×720`)
+
+### `v2026-12-06` (Initial `1280×720` WebP Pass)
+- `v2026-12-06/01-cell-bite.webp` through `05-reef-escort.webp`
